@@ -1,0 +1,5 @@
+Metric,Internal Test,NDB-UFES,Δ (ext − int)
+Accuracy,85.19%,76.05%,-9.14%
+Macro F1,81.69%,75.56%,-6.13%
+Macro Auroc,97.71%,93.20%,-4.51%
+Oscc Recall,95.11%,96.59%,+1.48%

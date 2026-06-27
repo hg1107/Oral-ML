@@ -1,0 +1,49 @@
+{
+  "nonleuk_expert": {
+    "before": 4.23,
+    "after": 2.58,
+    "temperature": 0.8161,
+    "perclass_before": {
+      "Normal": 13.01,
+      "OSMF": 10.82,
+      "OSCC": 23.6
+    },
+    "perclass_after": {
+      "Normal": 11.83,
+      "OSMF": 10.17,
+      "OSCC": 22.01
+    }
+  },
+  "leuk_expert": {
+    "before": 4.36,
+    "after": 5.95,
+    "temperature": 1.118,
+    "perclass_before": {
+      "Leuk-noDys": 13.77,
+      "Leuk-Dys": 13.77
+    },
+    "perclass_after": {
+      "Leuk-noDys": 14.27,
+      "Leuk-Dys": 14.27
+    }
+  },
+  "moe_system": {
+    "before": 6.55,
+    "after": 3.5,
+    "temperature": 0.8788,
+    "perclass_before": {
+      "Normal": 9.11,
+      "OSMF": 7.55,
+      "Leuk-noDys": 4.48,
+      "Leuk-Dys": 4.3,
+      "OSCC": 18.76
+    },
+    "perclass_after": {
+      "Normal": 8.53,
+      "OSMF": 7.0,
+      "Leuk-noDys": 4.35,
+      "Leuk-Dys": 3.25,
+      "OSCC": 17.9
+    }
+  }
+}

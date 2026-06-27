@@ -1,0 +1,82 @@
+{
+  "primary": {
+    "accuracy": 85.19,
+    "macro_f1": 81.69,
+    "macro_auroc": 97.71,
+    "macro_auroc_ci": [
+      97.31,
+      98.08
+    ],
+    "macro_f1_ci": [
+      79.3,
+      83.91
+    ],
+    "accuracy_ci": [
+      83.4,
+      86.9
+    ],
+    "per_class_auroc": {
+      "0_normal": 98.36,
+      "1_osmf": 99.36,
+      "2_leuk_no_d": 97.03,
+      "3_leuk_with_d": 95.79,
+      "4_oscc": 98.01,
+      "macro": 97.71
+    },
+    "oscc_threshold": 0.1687
+  },
+  "dual_threshold": {
+    "leuk_d_threshold": 0.4302,
+    "oscc_threshold": 0.1687,
+    "accuracy": 85.58,
+    "macro_f1": 82.18,
+    "leuk_d_recall_before": 58.93,
+    "leuk_d_recall_after": 61.9
+  },
+  "ablation_mcnemar": {
+    "best_argmax": {
+      "chi2": 52.673,
+      "p": 0.0,
+      "significant": true
+    },
+    "best_thresh": {
+      "chi2": 1.031,
+      "p": 0.3099,
+      "significant": false
+    },
+    "best_tta_argmax": {
+      "chi2": 36.696,
+      "p": 0.0,
+      "significant": true
+    },
+    "best_tta_thresh": {
+      "chi2": 2.726,
+      "p": 0.0987,
+      "significant": false
+    },
+    "swa_argmax": {
+      "chi2": 48.49,
+      "p": 0.0,
+      "significant": true
+    },
+    "swa_thresh": {
+      "chi2": 6.298,
+      "p": 0.0121,
+      "significant": true
+    },
+    "swa_tta_argmax": {
+      "chi2": 30.941,
+      "p": 0.0,
+      "significant": true
+    }
+  },
+  "flat_baseline": {
+    "accuracy": 79.23,
+    "macro_f1": 76.55,
+    "macro_auroc": 97.5,
+    "mcnemar_vs_primary": {
+      "chi2": 25.552,
+      "p": 0.0
+    }
+  }
+}

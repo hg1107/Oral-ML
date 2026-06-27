@@ -1,0 +1,4 @@
+,precision,recall,f1,support
+Leuk-noDys,63.82,79.97,70.99,589.0
+Leuk-Dys,89.51,62.62,73.69,1608.0
+OSCC,71.25,96.59,82.01,939.0

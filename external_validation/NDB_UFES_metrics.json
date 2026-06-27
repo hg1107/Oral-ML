@@ -1,0 +1,36 @@
+{
+  "accuracy": 76.05,
+  "macro_f1": 75.56,
+  "macro_auroc": 93.2,
+  "oscc_recall": 96.59,
+  "per_class": {
+    "Leuk-noDys": {
+      "precision": 63.82,
+      "recall": 79.97,
+      "f1": 70.99,
+      "support": 589
+    },
+    "Leuk-Dys": {
+      "precision": 89.51,
+      "recall": 62.62,
+      "f1": 73.69,
+      "support": 1608
+    },
+    "OSCC": {
+      "precision": 71.25,
+      "recall": 96.59,
+      "f1": 82.01,
+      "support": 939
+    }
+  },
+  "n_samples": 3136,
+  "n_classes_eval": 3,
+  "classes_evaluated": [
+    "Leuk-noDys",
+    "Leuk-Dys",
+    "OSCC"
+  ],
+  "dataset": "NDB-UFES",
+  "tau_oscc": 0.15,
+  "checkpoint": "./checkpoints_moe"
+}
